@@ -2,7 +2,7 @@
 
 **Name:** Rikhil Suhas Battula | **SRN:** R25EF216 | **Section:** CSE-3E
 
-Personal LeetCode practice log — part of B25CS0311 portfolio.
+Personal LeetCode practice log — part of Portfolio Building.
 
 ## Table of Contents
 - [Arrays & Strings](./arrays-strings)
